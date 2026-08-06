@@ -1,65 +1,137 @@
-import Image from "next/image";
+import Link from 'next/link'
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div>
+      <section className="relative text-white py-32 px-6 overflow-hidden min-h-[70vh] flex items-center">
+        <div
+         className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1726481217193-80cff1c2c352?w=1600&auto=format&fit=crop&q=80')" }}
+       ></div>
+       <div className="absolute inset-0 bg-gradient-to-r from-[var(--accent)]/95 via-[var(--accent)]/70 to-[var(--accent)]/30"></div>
+       <div className="max-w-4xl mx-auto text-center relative z-10 w-full">
+         <h1 className="font-heading text-4xl md:text-5xl font-bold mb-6 leading-tight">
+           Compassionate In-Home Care for Your Loved Ones
+         </h1>
+         <p className="text-lg text-blue-100 mb-10 max-w-2xl mx-auto">
+           Professional caregivers and specialists providing dignified, personalized care
+           right at home — serving Springfield, VA and surrounding areas.
+         </p>
+         <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link href="/contact" className="bg-white text-[var(--accent)] hover:bg-blue-50 transition px-8 py-4 rounded-lg font-semibold">
+              Request a Free Consultation
+            </Link>
+           <a href="tel:7033951701" className="border-2 border-white hover:bg-white/10 transition px-8 py-4 rounded-lg font-semibold">
+              Call (703) 395-1701
+            </a>
+         </div>
+        </div>
+      </section>
+
+      <section className="py-16 px-6 bg-white border-t border-b">
+         <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
+           <div className="text-center p-6 rounded-2xl bg-[var(--accent-light)]">
+              <div className="text-3xl mb-2">🛡️</div>
+              <p className="font-heading text-xl font-bold text-[var(--accent)]">Licensed</p>
+             <p className="text-gray-500 text-sm mt-1">& Insured Agency</p>
+            </div>
+           <div className="text-center p-6 rounded-2xl bg-[var(--accent-light)]">
+              <div className="text-3xl mb-2">✅</div>
+              <p className="font-heading text-xl font-bold text-[var(--accent)]">Background</p>
+              <p className="text-gray-500 text-sm mt-1">Checked Caregivers</p>
+            </div>
+           <div className="text-center p-6 rounded-2xl bg-[var(--accent-light)]">
+              <div className="text-3xl mb-2">🕐</div>
+              <p className="font-heading text-xl font-bold text-[var(--accent)]">24/7</p>
+             <p className="text-gray-500 text-sm mt-1">Care Availability</p>
+            </div>
+           <div className="text-center p-6 rounded-2xl bg-[var(--accent-light)]">
+             <div className="text-3xl mb-2">💬</div>
+             <p className="font-heading text-xl font-bold text-[var(--accent)]">Free</p>
+              <p className="text-gray-500 text-sm mt-1">Initial Consultation</p>
+           </div>
+         </div>
+        </section>
+
+      <section className="py-24 px-6 bg-[var(--accent-light)]">
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="font-heading text-3xl font-bold text-gray-900 mb-4">
+            Real Compassion. Real Results.
+          </h2>
+          <p className="text-gray-600 max-w-2xl mx-auto mb-16">
+            From companionship to personal care, every service is delivered right where your
+            loved one is most comfortable — helping them maintain independence and dignity at home.
           </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="bg-white rounded-2xl p-8 shadow-sm text-left">
+              <h3 className="font-heading text-xl font-bold mb-3 text-gray-900">Companion Care</h3>
+              <p className="text-gray-600 text-sm">Genuine friendship, conversation, meal preparation, light housekeeping, and errands.</p>
+            </div>
+            <div className="bg-white rounded-2xl p-8 shadow-sm text-left">
+              <h3 className="font-heading text-xl font-bold mb-3 text-gray-900">Personal Care</h3>
+              <p className="text-gray-600 text-sm">Bathing, grooming, dressing, and mobility assistance delivered with dignity.</p>
+            </div>
+            <div className="bg-white rounded-2xl p-8 shadow-sm text-left">
+              <h3 className="font-heading text-xl font-bold mb-3 text-gray-900">Specialized Care</h3>
+              <p className="text-gray-600 text-sm">Support for Alzheimer's, Parkinson's, dementia, and post-surgery recovery.</p>
+            </div>
+          </div>
+          <Link href="/services" className="inline-block mt-10 text-[var(--accent)] font-semibold hover:underline">
+            View All Services →
+          </Link>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+      </section>
+
+      <section className="py-24 px-6 bg-white">
+        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div>
+           <img
+              src="https://images.unsplash.com/photo-1576560665905-28b4d4ea3380?w=800&auto=format&fit=crop&q=80"
+             alt="Caregiver providing support"
+             className="rounded-2xl shadow-md w-full h-80 object-cover"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
+         </div>
+         <div>
+            <h2 className="font-heading text-3xl font-bold text-gray-900 mb-8">Your Path to Home Care</h2>
+           <div className="flex flex-col gap-6">
+              <div className="flex gap-4">
+               <div className="w-10 h-10 shrink-0 rounded-full bg-[var(--accent)] text-white flex items-center justify-center font-bold">1</div>
+               <div>
+                  <h3 className="font-semibold mb-1">Free Consultation</h3>
+                  <p className="text-gray-500 text-sm">One call, no pressure. We listen and understand your family's situation.</p>
+                </div>
+             </div>
+             <div className="flex gap-4">
+               <div className="w-10 h-10 shrink-0 rounded-full bg-[var(--accent)] text-white flex items-center justify-center font-bold">2</div>
+                <div>
+                 <h3 className="font-semibold mb-1">Custom Care Plan</h3>
+                 <p className="text-gray-500 text-sm">We build a schedule and plan around your loved one's actual needs.</p>
+                </div>
+              </div>
+              <div className="flex gap-4">
+                <div className="w-10 h-10 shrink-0 rounded-full bg-[var(--accent)] text-white flex items-center justify-center font-bold">3</div>
+                <div>
+                 <h3 className="font-semibold mb-1">Care Begins</h3>
+                 <p className="text-gray-500 text-sm">Your vetted caregiver arrives and care starts on your schedule.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[var(--accent)] text-white py-16 px-6 text-center">
+        <h2 className="font-heading text-2xl font-bold mb-3">Your Loved One Deserves to Stay Home.</h2>
+        <p className="text-blue-100 mb-6">One call. No pressure. We'll walk you through everything.</p>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <Link href="/contact" className="bg-white text-[var(--accent)] hover:bg-blue-50 transition px-8 py-4 rounded-lg font-semibold">
+            Get My Free Consultation
+          </Link>
+          <a href="tel:7033951701" className="border-2 border-white hover:bg-white/10 transition px-8 py-4 rounded-lg font-semibold">
+            Call (703) 395-1701
           </a>
         </div>
-      </main>
+      </section>
     </div>
-  );
+  )
 }
