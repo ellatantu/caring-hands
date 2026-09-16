@@ -64,9 +64,27 @@ export default function Services() {
           Every family's situation is different. Call us for a free, no-obligation consultation
           and we'll help you find the right care plan.
         </p>
-        <a href="tel:7033951701" className="inline-block bg-[var(--accent)] hover:bg-[var(--accent-hover)] transition text-white px-8 py-4 rounded-lg font-semibold">
-          Call (703) 395-1701
-        </a>
+        {/* Phone Numbers */}
+        <div className="flex flex-col leading-tight">
+
+          <span className="text-xs text-gray-500 mb-0.5">
+            Call us
+          </span>
+
+          <a
+            href="tel:5714713222"
+            className="text-sm font-semibold text-[var(--accent)] hover:text-[var(--accent-hover)] transition"
+          >
+            (571) 471-3222
+          </a>
+          <a
+            href="tel:7033951701"
+            className="text-sm font-semibold text-[var(--accent)] hover:text-[var(--accent-hover)] transition"
+          >
+            (703) 395-1701
+          </a>
+
+        </div>
       </section>
     </div>
   )
