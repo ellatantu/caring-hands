@@ -26,7 +26,8 @@ export default function Contact() {
             <h2 className="font-heading text-2xl font-bold text-gray-900 mb-6">Contact Information</h2>
             <div className="space-y-4 text-gray-600">
               <p><span className="font-semibold text-gray-900">Address:</span><br />8348 Traford Ln #204, Springfield, VA 22152</p>
-              <p><span className="font-semibold text-gray-900">Phone:</span><br /><a href="tel:7033951701" className="text-[var(--accent)] hover:underline">(703) 395-1701</a></p>
+              <p><span className="font-semibold text-gray-900">Phone:</span><br /><a href="tel:" className="text-[var(--accent)] hover:underline">(571) 471-3222</a></p>
+              <p><span className="font-semibold text-gray-900"></span><a href="tel:7033951701" className="text-[var(--accent)] hover:underline">(703) 395-1701</a></p>
               <p><span className="font-semibold text-gray-900">Email:</span><br /><a href="mailto:info@caringhandscaregiver.com" className="text-[var(--accent)] hover:underline">info@caringhandscaregiver.com</a></p>
             </div>
           </div>
