@@ -23,6 +23,7 @@ export default function Footer() {
         <div>
           <h4 className="font-semibold text-white mb-3">Contact</h4>
           <p className="text-sm text-gray-400">8348 Traford Ln #204<br />Springfield, VA 22152</p>
+          <p className="text-sm text-gray-400 mt-2"><a href="tel:5714713222" className="hover:text-white transition">(571) 471-3222</a></p>
           <p className="text-sm text-gray-400 mt-2"><a href="tel:7033951701" className="hover:text-white transition">(703) 395-1701</a></p>
           <p className="text-sm text-gray-400"><a href="mailto:info@caringhandscaregiver.com" className="hover:text-white transition">info@caringhandscaregiver.com</a></p>
         </div>
